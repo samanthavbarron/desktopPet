@@ -1,3 +1,8 @@
+<!-- moved-to-tangled -->
+> [!IMPORTANT]
+> **This fork is archived and no longer maintained. Please use the original project, [Adrianotiger/desktopPet](https://github.com/Adrianotiger/desktopPet).**
+> My other code now lives at [tangled.org/samantha.wiki](https://tangled.org/samantha.wiki).
+
 # Desktop Pet (eSheep)
 
 Can you remember eSheep, the lovely desktop sheep?
